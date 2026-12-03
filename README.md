@@ -372,6 +372,7 @@ Other professional tools:
 - [rea-agent-skill](https://github.com/thisisntartificial/rea-agent-skill) - Agent skill implementing the REA workflow with detailed reverse-engineering prompts.
 - [REA-Argonaut](https://github.com/PNWcoastie/REA-Argonaut) - Superset of REA with verified Rust reconstruction kits for Gemini and Google Antigravity.
 - [rea-casebook](https://github.com/pablodiazjorge/rea-casebook) - Claude Code mod that keeps a live casebook of the evidence REA gives the agent, with Markdown export.
+- [REA Cloud](https://reacloud.app/) - Hosted Linux workspace with REA preinstalled for tracing code and inspecting software artifacts in a browser.
 - [rea-comfyui-bridge](https://github.com/chengyansen-ai/rea-comfyui-bridge) - REA investigations of creative apps paired with read-only ComfyUI workflow audits.
 - [rea-engine](https://github.com/0xHavoc/rea-engine) - Static and runtime investigation, evidence-backed reconstruction, and differential verification for coding agents.
 - [REA-For-Web](https://github.com/sulaimwn/REA-For-Web) - Web service that explores uploaded apps, visualises their architecture, and answers questions about how they work.
