@@ -167,6 +167,7 @@ Projects whose README or author write-up credits REA for the investigation. List
 - [rea-paint-clone](https://github.com/takkekatechie/rea-paint-clone) - Paint-style image editor in one HTML file, rebuilt from REA behavior analysis.
 - [REA-Studio-Lab](https://github.com/tashuo111/REA-Studio-Lab) - Windows screen recorder and zoom editor prototype with mouse-follow zoom and 4K export.
 - [rec-rs](https://github.com/michaelshimeles/rec-rs) - macOS screen and camera recorder in Rust, an OBS alternative studied with REA.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [RENotepad](https://github.com/nikkoxgonzales/RENotepad) - Windows 10 Notepad rebuilt in Rust with the Windows 11 look, analysed with Ghidra through REA.
 - [review](https://github.com/KingDomino/review) - Preview-style PDF and image viewer and editor for Linux in Rust, with the Preview analysis done in REA.
 - [sketch](https://github.com/michaelshimeles/sketch) - Native Rust infinite-canvas design app, clean-room reimplementation studied with REA and Claude Code.
